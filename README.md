@@ -22,15 +22,17 @@ sudo apt-get install -y \
   libxkbcommon0 libxkbcommon-x11-0 qtbase5-dev
 ```
 
-4. Clone MegaPose6d and create megapose module
+4. Clone MegaPose6d, create megapose module, download pre-trained pose estimation models
 ```
 git clone https://github.com/megapose6d/megapose6d.git
 cd megapose6d && git submodule update --init
 pip install -e .
+python -m megapose.scripts.download --megapose_models
 ```
 
 5. Set environment variables (optional)
-For convenience, the MegaPose data directory can be changed by setting the environment variable MEGAPOSE_DATA_DIR. For example the data for the inference example will be downloaded to MEGAPOSE_DATA_DIR/examples. If not set manually, the directory local_data/ under the project root will be used.
+For convenience, the MegaPose data directory can be changed by setting the environment variable MEGAPOSE_DATA_DIR.
+Check out [MegaPose6D repository](https://github.com/megapose6d/megapose6d) for more details.
 
 
 
