@@ -1,0 +1,19 @@
+{
+  "height": 480,
+  "width": 640,
+  "object": "panel",
+  "labels": [
+    "panel"
+  ],
+  "camera": {
+    "model": "perspectiveWithoutDistortion",
+    "px": 921.170702,
+    "py": 919.018377,
+    "u0": 459.904354,
+    "v0": 351.238301
+  },
+  "megapose": {
+    "refinerIterations": 500,
+    "initialisationNumSamples": 576
+  }
+}
