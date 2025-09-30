@@ -1,4 +1,3 @@
-name: moAI
 channels:
    - conda-forge
    - pytorch
@@ -9,9 +8,9 @@ dependencies:
   - pip
   - python-wget
   - joblib
-  - pytorch==1.11.0
-  - torchvision==0.12.0
-  - cudatoolkit==11.3.1
+  - pytorch=1.11.0
+  - torchvision=0.12.0
+  - cudatoolkit=11.3.1
   - ipython
   - ipykernel
   - jupyterlab
@@ -25,7 +24,7 @@ dependencies:
   - selenium
   - geckodriver
   - firefox
-  - eigenpy==2.9
+  - eigenpy=2.9
   - pip:
       - numpy<2
       - meshcat
